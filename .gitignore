@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.Python
+.venv/
+venv/
+*_stems/
+*.mid.bak
+.idea/
+.vscode/

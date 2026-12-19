@@ -1,0 +1,101 @@
+{
+  "id": "logic_standard",
+  "name": "Logic Drum Kit Designer",
+  "name_ja": "Logic Drum Kit Designer",
+  "description": "Logic Pro Drum Kit Designer layout (C3 = MIDI 60, C1 = MIDI 36, C0 = MIDI 24), including extended keys below C1. Unlisted notes go to Other.",
+  "stem_order": [
+    "Kick",
+    "Snare",
+    "Hi-Hat",
+    "Tom",
+    "Clap",
+    "Crash",
+    "Ride",
+    "Tambourine",
+    "Shaker",
+    "Clave",
+    "Cowbell"
+  ],
+  "cc_routes": {
+    "4": "Hi-Hat"
+  },
+  "stems": {
+    "Kick": {
+      "notes": {
+        "35": "Kick",
+        "36": "Kick"
+      }
+    },
+    "Snare": {
+      "notes": {
+        "32": "Snare Rimshot Edge",
+        "34": "Snare Edge",
+        "37": "Snare Sidestick",
+        "38": "Snare Center",
+        "40": "Snare Rimshot"
+      }
+    },
+    "Hi-Hat": {
+      "notes": {
+        "31": "Hi-Hat Foot Splash",
+        "33": "Hi-Hat Foot Close",
+        "42": "Hi-Hat Closed",
+        "44": "Hi-Hat Foot Close",
+        "46": "Hi-Hat Open"
+      }
+    },
+    "Tom": {
+      "notes": {
+        "41": "Tom Low",
+        "43": "Tom Low",
+        "45": "Tom Mid",
+        "47": "Tom Mid",
+        "48": "Tom High",
+        "50": "Tom High"
+      }
+    },
+    "Clap": {
+      "notes": {
+        "39": "Hand Claps"
+      }
+    },
+    "Crash": {
+      "notes": {
+        "28": "Crash Left Stop",
+        "29": "Crash Right Stop",
+        "49": "Crash Left",
+        "55": "Splash Cymbal",
+        "57": "Crash Right"
+      }
+    },
+    "Ride": {
+      "notes": {
+        "51": "Ride Out",
+        "52": "Ride Edge",
+        "53": "Ride Bell",
+        "59": "Ride In"
+      }
+    },
+    "Tambourine": {
+      "notes": {
+        "54": "Tambourine"
+      }
+    },
+    "Shaker": {
+      "notes": {
+        "69": "Cabasa",
+        "70": "Maracas / Shaker"
+      }
+    },
+    "Clave": {
+      "notes": {
+        "75": "Claves"
+      }
+    },
+    "Cowbell": {
+      "notes": {
+        "56": "Cowbell"
+      }
+    }
+  }
+}
