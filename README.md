@@ -180,3 +180,13 @@ On macOS you can also double-click `SplitDrumMIDI.command`, drag a `.mid` file i
 **Maps:** add a JSON file under `maps/` to support another kit. No splitter code changes are required.
 
 **Tests:** `python3 -m unittest discover -s tests -v`
+
+---
+
+## 免責事項
+
+本ツールのご利用は自己責任でお願いいたします。使用前に元の MIDI ファイルや Logic Pro プロジェクトのバックアップを取ることをおすすめします。本ツールの使用によって生じたいかなる損害・トラブルについても、制作者は責任を負いかねます。
+
+## Disclaimer
+
+Use this tool at your own risk. Please back up your MIDI files and Logic Pro projects before use. The author is not responsible for any issues or data loss resulting from its use.
