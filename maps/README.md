@@ -4,8 +4,16 @@ Each `*.json` file in this folder is a drum map. The splitter loads maps by file
 
 ```bash
 python3 splitter/drum_stem_splitter.py drums.mid --map logic_standard
+python3 splitter/drum_stem_splitter.py drums.mid --map addictive_drums_2
+python3 splitter/drum_stem_splitter.py drums.mid --map superior_drummer_3
 python3 splitter/drum_stem_splitter.py --list-maps
 ```
+
+Included maps:
+
+- `logic_standard.json` … Logic Drum Kit Designer
+- `addictive_drums_2.json` … Addictive Drums 2 (AD2 Standard)
+- `superior_drummer_3.json` … Superior Drummer 3 default map
 
 ## Adding a map
 
@@ -19,10 +27,10 @@ The splitter reads stem names and order from the JSON file, so a future map can 
 
 No Python changes are required. `--list-maps` picks up new JSON files automatically.
 
-If you also use the Logic Pro Scripter script, add the same note table to `scripter/DrumStemFilter.js`. The unit tests check that `logic_standard.json` and the Scripter script stay aligned.
+If you also use the Logic Pro Scripter script, add the same note table to `scripter/DrumStemFilter.js` for the original Logic-only script, or to `scripter/DrumStemFilter_Multi.js` for map switching. The unit tests check that each JSON map stays aligned with the matching Scripter table.
 
 ---
 
 # ドラムマップ
 
-このフォルダの `*.json` がドラムマップです。ファイル名（拡張子なし）が `--map` の値になります。新しいキット用マップは JSON を追加するだけで使え、Python コードの変更は不要です。マップに無いノートは必ず `Other` に入り、ノートが失われることはありません。
+このフォルダの `*.json` がドラムマップです。ファイル名（拡張子なし）が `--map` の値になります。同梱マップは `logic_standard`（Logic Drum Kit Designer）、`addictive_drums_2`（Addictive Drums 2）、`superior_drummer_3`（Superior Drummer 3）です。新しいキット用マップは JSON を追加するだけで使え、Python コードの変更は不要です。マップに無いノートは必ず `Other` に入り、ノートが失われることはありません。

@@ -1,0 +1,169 @@
+{
+  "id": "superior_drummer_3",
+  "name": "Superior Drummer 3",
+  "name_ja": "Superior Drummer 3",
+  "description": "Toontrack Superior Drummer 3 default MIDI map. China notes go to Crash. Generic percussion (65) goes to Other. Unlisted notes go to Other.",
+  "stem_order": [
+    "Kick",
+    "Snare",
+    "Hi-Hat",
+    "Tom",
+    "Clap",
+    "Crash",
+    "Ride",
+    "Tambourine",
+    "Shaker",
+    "Clave",
+    "Cowbell"
+  ],
+  "cc_routes": {
+    "4": "Hi-Hat"
+  },
+  "stems": {
+    "Kick": {
+      "notes": {
+        "34": "Kick",
+        "35": "Kick",
+        "36": "Kick"
+      }
+    },
+    "Snare": {
+      "notes": {
+        "6": "Snare",
+        "33": "Snare Side",
+        "37": "Snare Sidestick",
+        "38": "Snare",
+        "39": "Snare Ruff",
+        "40": "Snare Rimshot",
+        "66": "Snare",
+        "67": "Snare",
+        "68": "Snare",
+        "69": "Snare Flam",
+        "70": "Snare",
+        "71": "Snare Rim",
+        "76": "Snare Sidestick",
+        "125": "Snare",
+        "126": "Snare",
+        "127": "Snare"
+      }
+    },
+    "Hi-Hat": {
+      "notes": {
+        "7": "Hi-Hat CC Edge",
+        "8": "Hi-Hat CC Tip",
+        "9": "Hi-Hat CC Bell",
+        "10": "Hi-Hat Pedal",
+        "11": "Hi-Hat Closed Tip",
+        "12": "Hi-Hat Loose Tip",
+        "13": "Hi-Hat Open 1 Tip",
+        "14": "Hi-Hat Open 2 Tip",
+        "15": "Hi-Hat Open 3 Tip",
+        "16": "Hi-Hat Open 4 Tip",
+        "17": "Hi-Hat Open 5 Tip",
+        "18": "Hi-Hat CC Edge",
+        "19": "Hi-Hat CC Tip",
+        "20": "Hi-Hat CC Bell",
+        "21": "Hi-Hat Pedal",
+        "22": "Hi-Hat Closed Edge",
+        "23": "Hi-Hat Pedal Splash",
+        "24": "Hi-Hat Open 1 Edge",
+        "25": "Hi-Hat Open 2 Edge",
+        "26": "Hi-Hat Open 3 Edge",
+        "42": "Hi-Hat Closed Tip",
+        "44": "Hi-Hat Pedal",
+        "46": "Hi-Hat Open 2 Edge",
+        "60": "Hi-Hat Open 4 Edge",
+        "61": "Hi-Hat Closed Tip",
+        "62": "Hi-Hat Tight Edge",
+        "63": "Hi-Hat Tight Tip",
+        "64": "Hi-Hat Loose Edge",
+        "119": "Hi-Hat Closed Bell",
+        "120": "Hi-Hat Loose Bell",
+        "121": "Hi-Hat Open 1 Bell",
+        "122": "Hi-Hat Open 2 Bell",
+        "123": "Hi-Hat Open 3 Bell",
+        "124": "Hi-Hat Open 4 Bell"
+      }
+    },
+    "Tom": {
+      "notes": {
+        "41": "Floor Tom 2",
+        "43": "Floor Tom 1",
+        "45": "Rack Tom 3",
+        "47": "Rack Tom 2",
+        "48": "Rack Tom 1",
+        "72": "Floor Tom 2 Rim",
+        "73": "Floor Tom 2 Rimshot",
+        "74": "Floor Tom 1 Rim",
+        "75": "Floor Tom 1 Rimshot",
+        "77": "Rack Tom 3 Rim",
+        "78": "Rack Tom 3 Rimshot",
+        "79": "Rack Tom 2 Rim",
+        "80": "Rack Tom 2 Rimshot",
+        "81": "Rack Tom 1 Rim",
+        "82": "Rack Tom 1 Rimshot"
+      }
+    },
+    "Crash": {
+      "notes": {
+        "27": "Crash 4",
+        "28": "Crash 1",
+        "29": "Crash 3",
+        "31": "Crash 2",
+        "32": "China 1",
+        "49": "Crash 1",
+        "50": "Crash 1 Mute",
+        "52": "China 1",
+        "54": "China 1 Mute",
+        "55": "Crash 3",
+        "56": "Crash 3 Mute",
+        "57": "Crash 2",
+        "58": "Crash 2 Mute",
+        "83": "Crash 4 Mute",
+        "84": "Crash 4 Bow Tip",
+        "85": "Crash 4 Bell",
+        "86": "Crash 4",
+        "87": "Crash 4 Bow",
+        "88": "Crash 4 Bell Tip",
+        "89": "Crash 1 Bow Tip",
+        "90": "Crash 1 Bell",
+        "91": "Crash 1",
+        "92": "Crash 1 Bow",
+        "93": "Crash 1 Bell Tip",
+        "94": "Crash 1 Mute",
+        "95": "Crash 3 Mute",
+        "96": "Crash 3 Bow Tip",
+        "97": "Crash 3 Bell",
+        "98": "Crash 3",
+        "99": "Crash 3 Bow",
+        "100": "Crash 3 Bell Tip",
+        "101": "Crash 2 Bow Tip",
+        "102": "Crash 2 Bell",
+        "103": "Crash 2",
+        "104": "Crash 2 Bow",
+        "105": "Crash 2 Bell Tip",
+        "106": "Crash 2 Mute",
+        "107": "China 1 Mute",
+        "108": "China 1 Bow Tip",
+        "109": "China 1 Bell",
+        "110": "China 1",
+        "111": "China 1 Bow",
+        "112": "China 1 Bell Tip"
+      }
+    },
+    "Ride": {
+      "notes": {
+        "30": "Ride Edge",
+        "51": "Ride Bow Tip",
+        "53": "Ride Bell",
+        "59": "Ride Edge",
+        "113": "Ride Bow Tip",
+        "114": "Ride Bell",
+        "115": "Ride Edge",
+        "116": "Ride Bow Tip",
+        "117": "Ride Bell Tip",
+        "118": "Ride Mute"
+      }
+    }
+  }
+}
