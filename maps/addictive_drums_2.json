@@ -1,0 +1,116 @@
+{
+  "id": "addictive_drums_2",
+  "name": "Addictive Drums 2",
+  "name_ja": "Addictive Drums 2",
+  "description": "XLN Audio Addictive Drums 2 AD2 Standard keymap. Flexi 1/2/3 slots are user-assignable, so those notes go to Other. Unlisted notes go to Other.",
+  "stem_order": [
+    "Kick",
+    "Snare",
+    "Hi-Hat",
+    "Tom",
+    "Clap",
+    "Crash",
+    "Ride",
+    "Tambourine",
+    "Shaker",
+    "Clave",
+    "Cowbell"
+  ],
+  "cc_routes": {
+    "4": "Hi-Hat"
+  },
+  "stems": {
+    "Kick": {
+      "notes": {
+        "36": "Kick"
+      }
+    },
+    "Snare": {
+      "notes": {
+        "5": "Snare CCpos Closed (brush)",
+        "6": "Snare CCpos Open/Shallow",
+        "26": "Snare Sweep Short 1 (brush)",
+        "28": "Snare Sweep Short 2 (brush)",
+        "29": "Snare Sweep No Accent (brush)",
+        "30": "Snare Sweep Fast Bright Accent (brush)",
+        "31": "Snare Sweep Slow Bright Accent (brush)",
+        "32": "Snare Sweep Fast Dark Accent (brush)",
+        "33": "Snare Sweep Slow Dark Accent (brush)",
+        "34": "Snare Sweep Mute (brush)",
+        "35": "Snare Closed Soft Tap (brush)",
+        "37": "Snare Rimshot",
+        "38": "Snare Open Hit",
+        "39": "Snare Rimshot Double",
+        "40": "Snare Open Hit Double",
+        "41": "Snare Shallow Rimshot",
+        "42": "Snare Sidestick",
+        "43": "Snare Shallow Hit",
+        "44": "Snare Rimclick",
+        "75": "Snare Sticks"
+      }
+    },
+    "Hi-Hat": {
+      "notes": {
+        "7": "Hi-Hat CC Shaft",
+        "8": "Hi-Hat CC Tip",
+        "9": "Hi-Hat CC Bell",
+        "48": "Hi-Hat Pedal Closed",
+        "49": "Hi-Hat Closed 1 Tip",
+        "50": "Hi-Hat Closed 1 Shaft",
+        "51": "Hi-Hat Closed 2 Tip",
+        "52": "Hi-Hat Closed 2 Shaft",
+        "53": "Hi-Hat Closed Bell",
+        "54": "Hi-Hat Open A",
+        "55": "Hi-Hat Open B",
+        "56": "Hi-Hat Open C",
+        "57": "Hi-Hat Open D",
+        "58": "Hi-Hat Open Bell",
+        "59": "Hi-Hat Pedal Open"
+      }
+    },
+    "Tom": {
+      "notes": {
+        "65": "Tom 4 Open Hit",
+        "66": "Tom 4 Rimshot",
+        "67": "Tom 3 Open Hit",
+        "68": "Tom 3 Rimshot",
+        "69": "Tom 2 Open Hit",
+        "70": "Tom 2 Rimshot",
+        "71": "Tom 1 Open Hit",
+        "72": "Tom 1 Rimshot"
+      }
+    },
+    "Crash": {
+      "notes": {
+        "46": "Cymbal 1 Hit Double",
+        "77": "Cymbal 1 Hit",
+        "78": "Cymbal 1 Choke",
+        "79": "Cymbal 2 Hit",
+        "80": "Cymbal 2 Choke",
+        "81": "Cymbal 3 Hit",
+        "82": "Cymbal 3 Choke",
+        "89": "Cymbal 4 Hit",
+        "90": "Cymbal 4 Choke",
+        "91": "Cymbal 5 Hit",
+        "92": "Cymbal 5 Choke",
+        "93": "Cymbal 6 Hit",
+        "94": "Cymbal 6 Choke"
+      }
+    },
+    "Ride": {
+      "notes": {
+        "3": "Ride 2 CCpos Tip/Bell",
+        "4": "Ride 1 CCpos Tip/Bell",
+        "45": "Ride 1 Tip Double",
+        "60": "Ride 1 Tip",
+        "61": "Ride 1 Bell",
+        "62": "Ride 1 Shaft",
+        "63": "Ride 1 Choke",
+        "84": "Ride 2 Tip",
+        "85": "Ride 2 Bell",
+        "86": "Ride 2 Shaft",
+        "87": "Ride 2 Choke"
+      }
+    }
+  }
+}
